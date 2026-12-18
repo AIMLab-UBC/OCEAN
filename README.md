@@ -18,7 +18,7 @@ See [`LICENSE`](LICENSE) for the full text, or <https://polyformproject.org/lice
 
 In short: you may use, modify, and redistribute this software for noncommercial and personal purposes, including research, study, and teaching. Commercial use is not permitted without a separate agreement.
 
-## Citation
+## Data
 
 You can download the H&E slide images (svs or tiff format) from here: TBD
 
