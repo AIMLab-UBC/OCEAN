@@ -8,6 +8,7 @@ This repository contains the training and inference code as well as the training
 
 - [License](#license)
 - [Citation](#citation)
+- [Data](#data)
 
 ## License
 
@@ -16,6 +17,10 @@ This code is released under the **PolyForm Noncommercial License 1.0.0**.
 See [`LICENSE`](LICENSE) for the full text, or <https://polyformproject.org/licenses/noncommercial/1.0.0>.
 
 In short: you may use, modify, and redistribute this software for noncommercial and personal purposes, including research, study, and teaching. Commercial use is not permitted without a separate agreement.
+
+## Citation
+
+You can download the H&E slide images (svs or tiff format) from here: TBD
 
 ## Citation
 
