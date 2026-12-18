@@ -19,6 +19,6 @@ In short: you may use, modify, and redistribute this software for noncommercial 
 
 ## Citation
 
-If you use this code or model in your research, please cite the associated publication:
+If you use this code or model or data in your research, please cite the associated publication:
 
 > Maryam Asadi-Aghbolaghi, Hossein Farahani, Allen Zhang, Ardalan Akbari, Sirim Kim, Ashley Chow, Sohier Dane, OCEAN Challenge Consortium, OTTA Consortium, David G Huntsman, C Blake Gilks, Susan Ramus, Martin Köbel, Anthony N Karnezis, Ali Bashashati, Machine Learning-driven Histotype Diagnosis of Ovarian Carcinoma: Insights from the OCEAN AI Challenge, medRxiv 2024.04.19.24306099; doi: https://doi.org/10.1101/2024.04.19.24306099
